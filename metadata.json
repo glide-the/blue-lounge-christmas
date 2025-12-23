@@ -1,0 +1,7 @@
+{
+  "name": "Blue Lounge Christmas",
+  "description": "An immersive cinematic UI experience featuring a dreamy blue aesthetic, frosted glass effects, and interactive festive elements powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
